@@ -1,6 +1,10 @@
 # The Movies Application
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.0.1.
+Search movies and build your own collections, using data from [The Movie Database (TMDB)](https://www.themoviedb.org/) API.
+
+**Stack:** Angular · NgRx Store · Angular Material · RxJS · ngx-spinner
+
+**Features:** popular movies and search, a movie details modal, and named collections you can create and fill.
 
 ## Live Demo
 
@@ -16,3 +20,7 @@ Link: [https://the-movies-application.vercel.app/](https://the-movies-applicatio
 ![Example 2](images/2.png)
 3.
 ![Example 3](images/3.png)
+
+## License
+
+MIT
